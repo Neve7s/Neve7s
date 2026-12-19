@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">HieysoN: Full-Stack Developer y AI Automation</title>
+  <desc id="d">Tarjeta de presentación con un flujo de automatización animado y cuatro servicios.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140B2E"/>
+      <stop offset="1" stop-color="#0A1633"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#EA4B71"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0;0.25 0;-0.25 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="agent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6FEB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="clip"><rect width="1200" height="660" rx="32"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .blink { animation: blink 1.8s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="660" fill="url(#bg)"/>
+    <rect width="1200" height="660" fill="url(#grid)"/>
+    <circle cx="1020" cy="120" r="210" fill="#58A6FF" opacity="0.28" filter="url(#blur)"/>
+    <circle cx="140" cy="600" r="200" fill="#EA4B71" opacity="0.2" filter="url(#blur)"/>
+    <circle cx="620" cy="330" r="160" fill="#8B5CF6" opacity="0.14" filter="url(#blur)"/>
+
+    <!-- Estado -->
+    <rect x="56" y="48" width="300" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <circle class="blink" cx="77" cy="65" r="5" fill="#2DD4BF"/>
+    <text x="94" y="70" font-size="14" fill="#99F6E4">Disponible para nuevos proyectos</text>
+
+    <!-- Nombre -->
+    <text x="52" y="178" font-size="96" font-weight="800" letter-spacing="-3" fill="url(#name)">HieysoN</text>
+    <text x="56" y="228" font-size="26" font-weight="600" fill="#E6EDF7">Full-Stack Developer &amp; AI Automation</text>
+    <text x="56" y="274" font-size="18" fill="#9AA7BD">Apps a medida, agentes de IA y automatizaciones</text>
+    <text x="56" y="300" font-size="18" fill="#9AA7BD">que hacen que tu negocio trabaje solo.</text>
+    <text class="mono" x="56" y="344" font-size="15" fill="#58A6FF">hieyson.com</text>
+    <text class="mono" x="176" y="344" font-size="15" fill="#7C8AA5">contacto@hieyson.com</text>
+
+    <!-- Panel de flujo -->
+    <rect x="640" y="48" width="512" height="296" rx="24" fill="#fff" fill-opacity="0.04" stroke="#fff" stroke-opacity="0.12"/>
+    <circle class="blink" cx="666" cy="78" r="4" fill="#EA4B71"/>
+    <text class="mono" x="678" y="83" font-size="13" fill="#7C8AA5">flujo en vivo</text>
+
+    <!-- Conexiones -->
+    <g fill="none" stroke="#fff" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="4 6">
+      <path id="p0" d="M768 196 L826 196"/>
+      <path id="p1" d="M966 196 C1004 196 1000 138 1036 138"/>
+      <path id="p2" d="M966 196 L1036 196"/>
+      <path id="p3" d="M966 196 C1004 196 1000 254 1036 254"/>
+    </g>
+
+    <!-- Pulsos -->
+    <g>
+      <circle r="4.5" fill="#58A6FF">
+        <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4.5" fill="#A78BFA">
+        <animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4.5" fill="#EA4B71">
+        <animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4.5" fill="#2DD4BF">
+        <animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Nodo cliente -->
+    <rect x="664" y="168" width="104" height="56" rx="16" fill="#fff" fill-opacity="0.07" stroke="#58A6FF" stroke-opacity="0.6"/>
+    <text x="716" y="193" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">WhatsApp</text>
+    <text class="mono" x="716" y="211" font-size="11" fill="#7C8AA5" text-anchor="middle">cliente</text>
+
+    <!-- Nodo agente -->
+    <rect x="826" y="154" width="140" height="84" rx="22" fill="#8B5CF6" opacity="0.6" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.35;0.75;0.35" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="826" y="154" width="140" height="84" rx="22" fill="url(#agent)" stroke="#fff" stroke-opacity="0.35"/>
+    <text x="896" y="190" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Agente IA</text>
+    <text class="mono" x="896" y="212" font-size="13" fill="#E9DDFF" text-anchor="middle">RAG</text>
+
+    <!-- Nodos destino -->
+    <g font-size="14" font-weight="600" fill="#fff" text-anchor="middle">
+      <rect x="1036" y="116" width="96" height="44" rx="14" fill="#fff" fill-opacity="0.07" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <text x="1084" y="143">CRM</text>
+      <rect x="1036" y="174" width="96" height="44" rx="14" fill="#fff" fill-opacity="0.07" stroke="#EA4B71" stroke-opacity="0.6"/>
+      <text x="1084" y="201">Datos</text>
+      <rect x="1036" y="232" width="96" height="44" rx="14" fill="#fff" fill-opacity="0.07" stroke="#2DD4BF" stroke-opacity="0.6"/>
+      <text x="1084" y="259">Correo</text>
+    </g>
+    <text class="mono" x="896" y="318" font-size="12" fill="#7C8AA5" text-anchor="middle">orquestado con n8n</text>
+
+    <!-- Tarjetas -->
+    <g transform="translate(56,376)">
+      <rect width="257" height="200" rx="22" fill="#fff" fill-opacity="0.04" stroke="#58A6FF" stroke-opacity="0.4"/>
+      <rect x="24" y="24" width="48" height="48" rx="14" fill="#58A6FF" fill-opacity="0.16"/>
+      <g transform="translate(24,24)" fill="none" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="10" y="12" width="28" height="24" rx="4"/><path d="M10 19H38"/>
+        <path d="M20 26L16 29L20 32M28 26L32 29L28 32"/>
+      </g>
+      <text x="24" y="118" font-size="20" font-weight="700" fill="#fff">Apps a medida</text>
+      <text x="24" y="148" font-size="14" fill="#9AA7BD">Rápidas, seguras y fáciles</text>
+      <text x="24" y="168" font-size="14" fill="#9AA7BD">de usar, sin distracciones.</text>
+    </g>
+
+    <g transform="translate(333,376)">
+      <rect width="257" height="200" rx="22" fill="#fff" fill-opacity="0.04" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <rect x="24" y="24" width="48" height="48" rx="14" fill="#A78BFA" fill-opacity="0.16"/>
+      <g transform="translate(24,24)" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 12H36A3 3 0 0 1 39 15V28A3 3 0 0 1 36 31H23L16 37V31H12A3 3 0 0 1 9 28V15A3 3 0 0 1 12 12Z"/>
+        <circle cx="17" cy="21.5" r="1.4" fill="#A78BFA"/><circle cx="24" cy="21.5" r="1.4" fill="#A78BFA"/><circle cx="31" cy="21.5" r="1.4" fill="#A78BFA"/>
+      </g>
+      <text x="24" y="118" font-size="20" font-weight="700" fill="#fff">Agentes de IA</text>
+      <text x="24" y="148" font-size="14" fill="#9AA7BD">Chatbots RAG que atienden</text>
+      <text x="24" y="168" font-size="14" fill="#9AA7BD">clientes y venden 24/7.</text>
+    </g>
+
+    <g transform="translate(610,376)">
+      <rect width="257" height="200" rx="22" fill="#fff" fill-opacity="0.04" stroke="#EA4B71" stroke-opacity="0.4"/>
+      <rect x="24" y="24" width="48" height="48" rx="14" fill="#EA4B71" fill-opacity="0.16"/>
+      <g transform="translate(24,24)" fill="none" stroke="#EA4B71" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="13" cy="16" r="4"/><circle cx="13" cy="32" r="4"/><circle cx="36" cy="24" r="5"/>
+        <path d="M17 16C26 16 26 24 31 24M17 32C26 32 26 24 31 24"/>
+      </g>
+      <text x="24" y="118" font-size="20" font-weight="700" fill="#fff">Automatización</text>
+      <text x="24" y="148" font-size="14" fill="#9AA7BD">Conecto CRM, correo y</text>
+      <text x="24" y="168" font-size="14" fill="#9AA7BD">WhatsApp en flujos estables.</text>
+    </g>
+
+    <g transform="translate(887,376)">
+      <rect width="257" height="200" rx="22" fill="#fff" fill-opacity="0.04" stroke="#2DD4BF" stroke-opacity="0.4"/>
+      <rect x="24" y="24" width="48" height="48" rx="14" fill="#2DD4BF" fill-opacity="0.16"/>
+      <g transform="translate(24,24)" fill="none" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="12" y="26" width="6" height="10" rx="1.5"/><rect x="21" y="18" width="6" height="18" rx="1.5"/><rect x="30" y="11" width="6" height="25" rx="1.5"/>
+      </g>
+      <text x="24" y="118" font-size="20" font-weight="700" fill="#fff">Sistemas B2B</text>
+      <text x="24" y="148" font-size="14" fill="#9AA7BD">Portales y paneles claros</text>
+      <text x="24" y="168" font-size="14" fill="#9AA7BD">para administrar todo.</text>
+    </g>
+
+    <!-- Stack -->
+    <text class="mono" x="600" y="624" font-size="13" fill="#7C8AA5" text-anchor="middle" xml:space="preserve"><tspan>React</tspan><tspan dx="22">Next.js</tspan><tspan dx="22">Node.js</tspan><tspan dx="22">Python</tspan><tspan dx="22">Django</tspan><tspan dx="22">PostgreSQL</tspan><tspan dx="22">MongoDB</tspan><tspan dx="22">n8n</tspan><tspan dx="22">LangChain</tspan><tspan dx="22">Docker</tspan></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="659" rx="31.5" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NDA5OTY2ZC0yYTM1LTRhNDUtYTJiOC01YWEyODEzNzkxMWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOj8mwLk3AHaR6aKa7/xX2kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMWFjNjkzYi1lNDZlLTQzMGItODJlYy0yNmRjMDEwYjU1OWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoLX5zVX9I6Mb1g13aMfDx5gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8vGtg1LNDpixMwGLNj65gL1HmdQl/vRCLamZ7+2sD0+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB0GgyJSd/SmKLIK7idYUA8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDWLbkMsCT/wHbrZwpbDgNsVRod+SCnwoIvm6oi2IBQ9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSqqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU0MDk5NjZkLTJhMzUtNGE0NS1hMmI4LTVhYTI4MTM3OTExYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMwOWU5YWYxLTA0OTAtNDFiMS1hMzQxLTJiMWYxMmQ5NmJjNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDy8a2DUs0OmLEzAYs2PrmAvUeZ1CX+9EItqZnv7awPT6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggLIjkgbCP5Lhm2ge9JmCUzgZkjuuQWmo/B0ckBhQ0ALmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4KEEkzKkDRtgIMDowhDKEqj9twH0fKFHWdZf5SKtQNx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK8TkW1bI+neHQo19YgLAz0Eq3haMpt1zhuNCxzEucf1O5l137X4c18dojCCQy8AHx+HaBpOtXSTvm2ISk/LnYc=</c2pa:manifest></metadata></svg>
