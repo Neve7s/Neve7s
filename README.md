@@ -1,6 +1,7 @@
 <div align="center">
 
 <!-- Banner animado (SVG con partículas + gradiente en movimiento) -->
+<img src="hieyson-hero.svg" alt="HieysoN, Full-Stack Developer y AI Automation" width="100%" />
 
 <h3 align="center">🧠 Entre algoritmos y café, nace la magia.</h3>
 
