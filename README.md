@@ -1,7 +1,6 @@
 <div align="center">
 
 <!-- Banner animado (SVG con partículas + gradiente en movimiento) -->
-<img src="hieyson-strip.svg" width="100%" alt="" />
 
 <h3 align="center">🧠 Entre algoritmos y café, nace la magia.</h3>
 
@@ -15,7 +14,6 @@
   <a href="mailto:contacto@hieyson.com"><img src="https://img.shields.io/badge/Email-contacto@hieyson.com-EA4B71?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img src="hieyson-strip.svg" width="100%" alt="" />
 
 <h2 align="center">💼 Lo que construyo</h2>
 
@@ -44,7 +42,6 @@
 </tr>
 </table>
 
-<img src="hieyson-strip.svg" width="100%" alt="" />
 
 <h2 align="center">🧩 Stack</h2>
 
@@ -73,7 +70,6 @@
   <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Neve7s&theme=dark&hide_border=true&layout=compact&langs_count=8" />
 </p>
 
-<img src="hieyson-strip.svg" width="100%" alt="" />
 
 <h2 align="center">🤝 Hablemos</h2>
 
